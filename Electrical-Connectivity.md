@@ -8,7 +8,9 @@ The schematics are based on the DD1 but should be transferable to other Fanatec 
 Like shown in the schematics most inputs of the wheel are pulled up to +5V by a resistor when the circuit is open e.g. nothing is connected. To give a digital input the connection has to be shorted to ground e.g. by a button.
 
 This means:
+
 LOW --> Pressed
+
 HIGH --> not Pressed
 
 For Analog inputs, when needed or possible, a voltage between +0V(GND) and +5V has to be supplied.
