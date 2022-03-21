@@ -1,4 +1,4 @@
-Basic Informations about the electrical circuit in the Fanatec Wheelbases. This is intended to give an understanding how to connect buttons, switches or analog components such the wheelbase can interpret the signals in the right way. Mainly the Documentation of scattered information about the different connections should be collected here in one spot. It should be made accessible for all 
+Basic Informations about the electrical circuit in the Fanatec Wheelbases. This is intended to give an understanding how to connect buttons, switches or analog components such the wheelbase can interpret the signals in the right way. Mainly the Documentation of scattered information about the different connections should be collected here in one spot. It should be made accessible for all.
 
 # Basics Wheelbase
 The schematics are based on the DD1 but should be transferable to other Fanatec wheelbases, especially the connections for the peripherals. Depending on your base the CAN, Data, E-Stop, Torque-Key and/or Handbrake connectors might not be present.
