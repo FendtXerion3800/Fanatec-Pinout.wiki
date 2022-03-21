@@ -38,22 +38,40 @@ Specific informations are to be found on the chapters of the peripherals.
 # Handbrake
 
 Connector found on:
-DD1, DD2, CSL DD, CSL Elite
+* DD1
+* DD2
+* CSL DD 
+* CSL Elite
 
 Not available on:
-CSW 2.5 (Connection See Quick Guide)
+* CSW 2.5 (For connection see [Fanatec ClubSport Handbrake V1.5 - Quick Guide](https://fanatec.com/media/pdf/dd/6d/14/CS-Handbrake-V1-5-QGRVHkMSdw9GMea.pdf))
 
-Reference:
-[Fanatec ClubSport Handbrake V1.5 - Quick Guide](https://fanatec.com/media/pdf/dd/6d/14/CS-Handbrake-V1-5-QGRVHkMSdw9GMea.pdf)
+Pins Required:
+* 1 - GND
+* 5 - Analog Signal (0V - +5V)
+* 6 - +5V
 
+The minimal and maximal value of the analog handbrake signal has to be calibrated after every start of the Wheelbase. This is done pulling the Handbrake to the max. The values are mapped automaticly.
+There is a minimal voltage required in the lowest position of the brake, or else the wheelbase will reset the calibration every time the voltage drops below a certain point.
+The exact threshold has to be investigatet yet.
 
 ## Example circuit diagram
 
-### Potentiometer 
+### Potentiometer
+The solition with a Potentiometer is similar to Fanatec ClubSport Handbrake V1.5.
+Reference:
+[Fanatec ClubSport Handbrake V1.5 - Quick Guide](https://fanatec.com/media/pdf/dd/6d/14/CS-Handbrake-V1-5-QGRVHkMSdw9GMea.pdf)
+
+![](https://raw.githubusercontent.com/FendtXerion3800/Fanatec-Connectivity/main/Images/schematics/Handbrake_Poti_Schematic.PNG)
+
+### Load Cell and Op-Amp
+
+For this variant I used a 20kg Loadcell and a INA-333 OpAmp with an amplification of 1000. **In my case there is a minimal physical load on the loadcell from a spring which causes a minimal voltage obove +0.5V on pin 5 and no reset of the calibration.** I still have to find a way to raise the voltage obove the threshold if the rest force is around 0N.
+![](https://raw.githubusercontent.com/FendtXerion3800/Fanatec-Connectivity/main/Images/schematics/Handbrake_Load-Cell_Schematic.PNG)
 
 ### Pressure Sensor
 
-### Load Cell and Op-Amp
+Project work in progress.
 
 # Shifter-Ports
 
