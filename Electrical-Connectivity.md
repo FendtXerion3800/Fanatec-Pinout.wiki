@@ -37,10 +37,23 @@ Specific informations are to be found on the chapters of the peripherals.
 
 # Handbrake
 
-Connector Found on:
-DD1, DD2, CSL DD, 
+Connector found on:
+DD1, DD2, CSL DD, CSL Elite
+
+Not available on:
+CSW 2.5 (Connection See Quick Guide)
+
+Reference:
+[Fanatec ClubSport Handbrake V1.5 - Quick Guide](https://fanatec.com/media/pdf/dd/6d/14/CS-Handbrake-V1-5-QGRVHkMSdw9GMea.pdf)
+
 
 ## Example circuit diagram
+
+### Potentiometer 
+
+### Pressure Sensor
+
+### Load Cell and Op-Amp
 
 # Shifter-Ports
 
